@@ -1,6 +1,235 @@
 [
   {
     "schema": 1,
+    "id": "1130-9fcf1a00-normal-sauran-full-w0ft",
+    "build_sha": "9fcf1a00",
+    "rom_sha256": "1f3b040cdf8391d90c3836299edbf80af2690bbf50baf5d71d5cb58c164d87bc",
+    "rom_size": 1048576,
+    "emulator": {
+      "name": "pyboy",
+      "version": "2.7.0",
+      "window": "null",
+      "cgb": true
+    },
+    "hero": "Sauran",
+    "class_id": 1,
+    "player_type": "first-timer",
+    "player_policy": "official-wrap-v13+first-timer-hands",
+    "run_kind": "full",
+    "start_state": null,
+    "difficulty": "normal",
+    "seed": 2064128952,
+    "started": "2026-12-07T11:23:08-05:00",
+    "ended": "2026-12-07T11:23:25-05:00",
+    "timezone": "America/New_York",
+    "outcome": "died",
+    "timings": {
+      "wall_s": 16.97,
+      "play_s": 155,
+      "emulated_frames": 9312,
+      "video_frames": 929,
+      "fps": 548.7,
+      "realtime_x": 9.19
+    },
+    "profile": {
+      "wall_s": 16.97,
+      "emulated_frames": 9312,
+      "fps": 548.7,
+      "realtime_x": 9.19,
+      "seconds": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "calls": {
+        "policy": 0,
+        "pathing": 0,
+        "observe": 0,
+        "emu": 0,
+        "capture": 0,
+        "video": 0,
+        "save_state": 0
+      },
+      "pct_of_wall": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "path_cache": {
+        "hit": 116,
+        "miss": 124,
+        "hit_rate": 0.483
+      },
+      "accounted_s": 0.0
+    },
+    "deaths": [
+      {
+        "stage": 1,
+        "room": 8,
+        "in_boss": 0,
+        "cause": "enemy_contact_or_shot",
+        "status": "bleed",
+        "status_at_death": "",
+        "status_age_s": 137.87,
+        "enemy_kinds": [
+          33,
+          0,
+          0,
+          13,
+          33,
+          33,
+          30
+        ],
+        "hp_before": 2,
+        "play_s": 155,
+        "frame": 9312,
+        "score": 0,
+        "coins": 3,
+        "hostiles_alive": 7,
+        "projectiles": 1
+      }
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "play_s": 155,
+        "wall_s": 16.78,
+        "frames": 9312,
+        "rooms": [
+          7,
+          8
+        ],
+        "room_count": 2,
+        "dmg": 21,
+        "hits": 12,
+        "deaths": 1,
+        "death_causes": [
+          "enemy_contact_or_shot"
+        ],
+        "boss_seen": 0,
+        "boss_cleared": 0,
+        "boss_s": 0.0,
+        "status": {
+          "haste": 2,
+          "bleed": 1
+        },
+        "hp_min": 0,
+        "outcome": "died"
+      }
+    ],
+    "furthest": "stage 1, room 8",
+    "end": {
+      "screen": 5,
+      "screen_name": "room",
+      "hp": 0,
+      "hp_max": 16,
+      "mp": 0,
+      "room": 8,
+      "stage": 1,
+      "score": 0,
+      "coins": 3,
+      "bosses": 0,
+      "x": 128,
+      "y": 133
+    },
+    "video": "gameplay.mp4",
+    "gif": "gameplay-open.gif",
+    "telemetry": "telemetry.json",
+    "commentary": "commentary.md",
+    "notes": [
+      "Died stage 1 room 8 to enemy_contact_or_shot."
+    ],
+    "bugs": [],
+    "blank_shots": [
+      "screenshots/08-gameover.png",
+      "screenshots/09-final.png"
+    ],
+    "screenshots": [
+      {
+        "file": "screenshots/01-title.png",
+        "colors": 17,
+        "note": "title (intro muted)",
+        "blank": false
+      },
+      {
+        "file": "screenshots/02-class-select.png",
+        "colors": 9,
+        "note": "Sauran highlighted, difficulty=normal",
+        "blank": false
+      },
+      {
+        "file": "screenshots/04-run-start.png",
+        "colors": 28,
+        "note": "screen=room",
+        "blank": false
+      },
+      {
+        "file": "screenshots/05-combat.png",
+        "colors": 28,
+        "note": "room=7 hp=16/16 hostiles=18",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t01s.png",
+        "colors": 30,
+        "note": "t=30s room=7 hp=6 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t02s.png",
+        "colors": 20,
+        "note": "t=60s room=7 hp=7 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t03s.png",
+        "colors": 20,
+        "note": "t=90s room=7 hp=8 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t04s.png",
+        "colors": 24,
+        "note": "t=120s room=7 hp=9 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t05s.png",
+        "colors": 28,
+        "note": "t=150s room=8 hp=4 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-death.png",
+        "colors": 28,
+        "note": "death: enemy_contact_or_shot room=8",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-gameover.png",
+        "colors": 2,
+        "note": "game over",
+        "blank": true
+      },
+      {
+        "file": "screenshots/09-final.png",
+        "colors": 2,
+        "note": "outcome=died screen=room",
+        "blank": true
+      }
+    ],
+    "href": "runs/1130-9fcf1a00-normal-sauran-full-w0ft/"
+  },
+  {
+    "schema": 1,
     "id": "1130-9fcf1a00-normal-sauran-full-w0hu",
     "build_sha": "9fcf1a00",
     "rom_sha256": "1f3b040cdf8391d90c3836299edbf80af2690bbf50baf5d71d5cb58c164d87bc",
