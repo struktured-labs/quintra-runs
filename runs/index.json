@@ -1,6 +1,283 @@
 [
   {
     "schema": 1,
+    "id": "1130-9fcf1a00-normal-sauran-full-w0hu",
+    "build_sha": "9fcf1a00",
+    "rom_sha256": "1f3b040cdf8391d90c3836299edbf80af2690bbf50baf5d71d5cb58c164d87bc",
+    "rom_size": 1048576,
+    "emulator": {
+      "name": "pyboy",
+      "version": "2.7.0",
+      "window": "null",
+      "cgb": true
+    },
+    "hero": "Sauran",
+    "class_id": 1,
+    "player_type": "human-style",
+    "player_policy": "official-wrap-v13+human-hands",
+    "run_kind": "full",
+    "start_state": null,
+    "difficulty": "normal",
+    "seed": 2064128952,
+    "started": "2026-12-07T11:23:08-05:00",
+    "ended": "2026-12-07T11:23:40-05:00",
+    "timezone": "America/New_York",
+    "outcome": "died",
+    "timings": {
+      "wall_s": 32.85,
+      "play_s": 283,
+      "emulated_frames": 17138,
+      "video_frames": 2089,
+      "fps": 521.7,
+      "realtime_x": 8.73
+    },
+    "profile": {
+      "wall_s": 32.85,
+      "emulated_frames": 17138,
+      "fps": 521.7,
+      "realtime_x": 8.73,
+      "seconds": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "calls": {
+        "policy": 0,
+        "pathing": 0,
+        "observe": 0,
+        "emu": 0,
+        "capture": 0,
+        "video": 0,
+        "save_state": 0
+      },
+      "pct_of_wall": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "path_cache": {
+        "hit": 386,
+        "miss": 747,
+        "hit_rate": 0.341
+      },
+      "accounted_s": 0.0
+    },
+    "deaths": [
+      {
+        "stage": 1,
+        "room": 12,
+        "in_boss": 0,
+        "cause": "bleed",
+        "status": "bleed",
+        "status_at_death": "bleed",
+        "status_age_s": 5.47,
+        "enemy_kinds": [
+          9,
+          33,
+          12,
+          33,
+          33
+        ],
+        "hp_before": 1,
+        "play_s": 283,
+        "frame": 17138,
+        "score": 0,
+        "coins": 38,
+        "hostiles_alive": 5,
+        "projectiles": 5
+      }
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "play_s": 283,
+        "wall_s": 31.94,
+        "frames": 17138,
+        "rooms": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "room_count": 9,
+        "dmg": 36,
+        "hits": 24,
+        "deaths": 1,
+        "death_causes": [
+          "bleed"
+        ],
+        "boss_seen": 0,
+        "boss_cleared": 0,
+        "boss_s": 0.0,
+        "status": {
+          "bleed": 2,
+          "haste": 1
+        },
+        "hp_min": 0,
+        "outcome": "died"
+      }
+    ],
+    "furthest": "stage 1, room 12",
+    "end": {
+      "screen": 5,
+      "screen_name": "room",
+      "hp": 0,
+      "hp_max": 16,
+      "mp": 1,
+      "room": 12,
+      "stage": 1,
+      "score": 0,
+      "coins": 38,
+      "bosses": 0,
+      "x": 132,
+      "y": 88
+    },
+    "video": "gameplay.mp4",
+    "gif": "gameplay-open.gif",
+    "telemetry": "telemetry.json",
+    "commentary": "commentary.md",
+    "notes": [
+      "Stage 1 room 9: rune_sequence (locked).",
+      "Solved rune_sequence in stage 1 room 9.",
+      "Stage 1 room 10: none combat-sealed.",
+      "Stage 1 room 1: none combat-sealed.",
+      "Sealed room 1 t=30s pos=(150,71) hp=16 hostiles=1.",
+      "Stage 1 room 3: none combat-sealed.",
+      "Stage 1 room 2: none combat-sealed.",
+      "Sealed room 2 t=30s pos=(205,56) hp=2 hostiles=1.",
+      "Stage 1 room 9: rune_sequence.",
+      "Stage 1 room 12: prism_toggle (locked).",
+      "Died stage 1 room 12 to bleed."
+    ],
+    "bugs": [],
+    "blank_shots": [],
+    "screenshots": [
+      {
+        "file": "screenshots/01-title.png",
+        "colors": 17,
+        "note": "title (intro muted)",
+        "blank": false
+      },
+      {
+        "file": "screenshots/02-class-select.png",
+        "colors": 9,
+        "note": "Sauran highlighted, difficulty=normal",
+        "blank": false
+      },
+      {
+        "file": "screenshots/04-run-start.png",
+        "colors": 28,
+        "note": "screen=room",
+        "blank": false
+      },
+      {
+        "file": "screenshots/05-combat.png",
+        "colors": 28,
+        "note": "room=7 hp=16/16 hostiles=18",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t01s.png",
+        "colors": 26,
+        "note": "t=30s room=9 hp=16 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-puzzle-s1-r9.png",
+        "colors": 27,
+        "note": "solved puzzle in room 9",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t02s.png",
+        "colors": 27,
+        "note": "t=60s room=10 hp=15 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/07-progress-s1-r1.png",
+        "colors": 24,
+        "note": "progress stage=1 room=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t03s.png",
+        "colors": 25,
+        "note": "t=90s room=1 hp=16 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t04s.png",
+        "colors": 24,
+        "note": "t=120s room=1 hp=16 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t05s.png",
+        "colors": 32,
+        "note": "t=150s room=3 hp=12 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t06s.png",
+        "colors": 34,
+        "note": "t=180s room=2 hp=2 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t07s.png",
+        "colors": 21,
+        "note": "t=210s room=9 hp=4 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t08s.png",
+        "colors": 30,
+        "note": "t=240s room=11 hp=12 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/06-t09s.png",
+        "colors": 33,
+        "note": "t=270s room=12 hp=7 stage=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-death.png",
+        "colors": 32,
+        "note": "death: bleed room=12",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-gameover.png",
+        "colors": 9,
+        "note": "game over",
+        "blank": false
+      },
+      {
+        "file": "screenshots/09-final.png",
+        "colors": 9,
+        "note": "outcome=died screen=room",
+        "blank": false
+      }
+    ],
+    "href": "runs/1130-9fcf1a00-normal-sauran-full-w0hu/"
+  },
+  {
+    "schema": 1,
     "id": "2130-35cf512b-normal-sauran-full-w7r182L-pub",
     "build_sha": "35cf512b",
     "rom_sha256": "7249269fc61b1831f82b93653ab2153ffa634c573d511b0b514454374968c8c4",
