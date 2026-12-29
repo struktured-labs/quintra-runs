@@ -1,6 +1,205 @@
 [
   {
     "schema": 1,
+    "id": "20261229-1555-5d73927f-normal-sauran-full-qp14-hu",
+    "build_sha": "5d73927f",
+    "rom_sha256": "cc34b7be023930c459abaa02abd0d72223a1bdb8217aea520280d0cab9f4a536",
+    "rom_size": 2097152,
+    "emulator": {
+      "name": "pyboy",
+      "version": "2.7.0",
+      "window": "null",
+      "cgb": true
+    },
+    "hero": "Sauran",
+    "class_id": 1,
+    "player_type": "human-style",
+    "player_policy": "official-wrap-v13+human-hands",
+    "run_kind": "full",
+    "start_state": null,
+    "difficulty": "normal",
+    "seed": 2064126509,
+    "started": "2026-12-29T15:55:41-05:00",
+    "ended": "2026-12-29T15:55:44-05:00",
+    "timezone": "America/New_York",
+    "outcome": "died",
+    "timings": {
+      "wall_s": 2.83,
+      "play_s": 28,
+      "emulated_frames": 1692,
+      "video_frames": 207,
+      "fps": 597.9,
+      "realtime_x": 10.01
+    },
+    "profile": {
+      "wall_s": 2.83,
+      "emulated_frames": 1692,
+      "fps": 597.9,
+      "realtime_x": 10.01,
+      "seconds": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "calls": {
+        "policy": 0,
+        "pathing": 0,
+        "observe": 0,
+        "emu": 0,
+        "capture": 0,
+        "video": 0,
+        "save_state": 0
+      },
+      "pct_of_wall": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "path_cache": {
+        "hit": 47,
+        "miss": 84,
+        "hit_rate": 0.359
+      },
+      "accounted_s": 0.0
+    },
+    "deaths": [
+      {
+        "stage": 1,
+        "room": 4,
+        "in_boss": 0,
+        "cause": "bleed",
+        "status": "bleed",
+        "status_at_death": "bleed",
+        "status_age_s": 0.0,
+        "enemy_kinds": [
+          33,
+          9,
+          33,
+          2,
+          33
+        ],
+        "hp_before": 4,
+        "play_s": 28,
+        "frame": 1692,
+        "score": 0,
+        "coins": 3,
+        "hostiles_alive": 5,
+        "projectiles": 1
+      }
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "play_s": 28,
+        "wall_s": 2.29,
+        "frames": 1692,
+        "rooms": [
+          3,
+          4
+        ],
+        "room_count": 2,
+        "dmg": 10,
+        "hits": 7,
+        "deaths": 1,
+        "death_causes": [
+          "bleed"
+        ],
+        "boss_seen": 0,
+        "boss_cleared": 0,
+        "boss_s": 0.0,
+        "status": {
+          "bleed": 4
+        },
+        "hp_min": 0,
+        "outcome": "died",
+        "hit_src": {
+          "other": 8,
+          "contact:33": 2
+        }
+      }
+    ],
+    "furthest": "stage 1, room 4",
+    "end": {
+      "screen": 5,
+      "screen_name": "room",
+      "hp": 0,
+      "hp_max": 10,
+      "mp": 0,
+      "room": 4,
+      "stage": 1,
+      "score": 0,
+      "coins": 3,
+      "bosses": 0,
+      "x": 126,
+      "y": 56
+    },
+    "video": "gameplay.mp4",
+    "gif": "gameplay-open.gif",
+    "telemetry": "telemetry.json",
+    "commentary": "commentary.md",
+    "notes": [
+      "Long intro detected; waited for the title screen before START.",
+      "Stage 1 room 4: rune_sequence (locked).",
+      "Died stage 1 room 4 to bleed."
+    ],
+    "bugs": [],
+    "blank_shots": [],
+    "screenshots": [
+      {
+        "file": "screenshots/01-title.png",
+        "colors": 33,
+        "note": "title (intro muted)",
+        "blank": false
+      },
+      {
+        "file": "screenshots/02-class-select.png",
+        "colors": 27,
+        "note": "Sauran highlighted, difficulty=normal",
+        "blank": false
+      },
+      {
+        "file": "screenshots/04-run-start.png",
+        "colors": 24,
+        "note": "screen=room",
+        "blank": false
+      },
+      {
+        "file": "screenshots/05-combat.png",
+        "colors": 24,
+        "note": "room=3 hp=10/10 hostiles=14",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-death.png",
+        "colors": 25,
+        "note": "death: bleed room=4",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-gameover.png",
+        "colors": 8,
+        "note": "game over",
+        "blank": false
+      },
+      {
+        "file": "screenshots/09-final.png",
+        "colors": 8,
+        "note": "outcome=died screen=room",
+        "blank": false
+      }
+    ],
+    "href": "runs/20261229-1555-5d73927f-normal-sauran-full-qp14-hu/"
+  },
+  {
+    "schema": 1,
     "id": "1130-9fcf1a00-normal-sauran-full-w0ft",
     "build_sha": "9fcf1a00",
     "rom_sha256": "1f3b040cdf8391d90c3836299edbf80af2690bbf50baf5d71d5cb58c164d87bc",
