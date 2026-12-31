@@ -1,6 +1,192 @@
 [
   {
     "schema": 1,
+    "id": "20261231-1058-8c612dd2-normal-vespine-s8boss-qp17-hu",
+    "build_sha": "8c612dd2",
+    "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
+    "rom_size": 2097152,
+    "emulator": {
+      "name": "pyboy",
+      "version": "2.7.0",
+      "window": "null",
+      "cgb": true
+    },
+    "hero": "Vespine",
+    "class_id": 4,
+    "player_type": "human-style",
+    "player_policy": "official-wrap-v13+human-hands",
+    "run_kind": "stage-start",
+    "start_state": "quintra-stage-06-boss-vespine.pyboy",
+    "difficulty": "normal",
+    "seed": 1369886733,
+    "started": "2026-12-31T10:58:51-05:00",
+    "ended": "2026-12-31T10:58:51-05:00",
+    "timezone": "America/New_York",
+    "outcome": "died",
+    "timings": {
+      "wall_s": 0.53,
+      "play_s": 3,
+      "emulated_frames": 216,
+      "video_frames": 27,
+      "fps": 407.5,
+      "realtime_x": 6.82
+    },
+    "profile": {
+      "wall_s": 0.53,
+      "emulated_frames": 216,
+      "fps": 407.5,
+      "realtime_x": 6.82,
+      "seconds": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "calls": {
+        "policy": 0,
+        "pathing": 0,
+        "observe": 0,
+        "emu": 0,
+        "capture": 0,
+        "video": 0,
+        "save_state": 0
+      },
+      "pct_of_wall": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "path_cache": {
+        "hit": 0,
+        "miss": 0,
+        "hit_rate": 0.0
+      },
+      "accounted_s": 0.0
+    },
+    "deaths": [
+      {
+        "stage": 6,
+        "room": 135,
+        "in_boss": 1,
+        "cause": "boss",
+        "status": "",
+        "status_at_death": "",
+        "status_age_s": null,
+        "enemy_kinds": [
+          1
+        ],
+        "hp_before": 4,
+        "play_s": 3,
+        "frame": 216,
+        "score": 0,
+        "coins": 40,
+        "hostiles_alive": 1,
+        "projectiles": 0
+      }
+    ],
+    "stages": [
+      {
+        "stage": 6,
+        "play_s": 3,
+        "wall_s": 0.52,
+        "frames": 216,
+        "rooms": [
+          135
+        ],
+        "room_count": 1,
+        "dmg": 12,
+        "hits": 3,
+        "deaths": 1,
+        "death_causes": [
+          "boss"
+        ],
+        "boss_seen": 1,
+        "boss_cleared": 0,
+        "boss_s": 3.6,
+        "status": {},
+        "hp_min": 0,
+        "outcome": "died",
+        "hit_src": {
+          "contact:1": 4,
+          "other": 8
+        }
+      }
+    ],
+    "furthest": "stage 6, room 135, 5 bosses",
+    "end": {
+      "screen": 5,
+      "screen_name": "room",
+      "hp": 0,
+      "hp_max": 12,
+      "mp": 5,
+      "room": 135,
+      "stage": 6,
+      "score": 0,
+      "coins": 40,
+      "bosses": 5,
+      "x": 40,
+      "y": 60
+    },
+    "video": "gameplay.mp4",
+    "gif": "gameplay-open.gif",
+    "telemetry": "telemetry.json",
+    "commentary": "commentary.md",
+    "notes": [
+      "Stage-start run loaded from quintra-stage-06-boss-vespine.pyboy (not a full boot).",
+      "Entered a Colossus fight on stage 6.",
+      "Died stage 6 room 135 to boss during boss."
+    ],
+    "bugs": [],
+    "blank_shots": [],
+    "screenshots": [
+      {
+        "file": "screenshots/04-run-start.png",
+        "colors": 22,
+        "note": "stage-start quintra-stage-06-boss-vespine.pyboy screen=room stage=6 room=135",
+        "blank": false
+      },
+      {
+        "file": "screenshots/11-boss-s6.png",
+        "colors": 22,
+        "note": "colossus stage 6",
+        "blank": false
+      },
+      {
+        "file": "screenshots/05-combat.png",
+        "colors": 22,
+        "note": "room=135 hp=12/12 hostiles=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-death.png",
+        "colors": 26,
+        "note": "death: boss room=135",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-gameover.png",
+        "colors": 8,
+        "note": "game over",
+        "blank": false
+      },
+      {
+        "file": "screenshots/09-final.png",
+        "colors": 8,
+        "note": "outcome=died screen=room",
+        "blank": false
+      }
+    ],
+    "href": "runs/20261231-1058-8c612dd2-normal-vespine-s8boss-qp17-hu/"
+  },
+  {
+    "schema": 1,
     "id": "20261231-1057-8c612dd2-normal-corvin-s9boss-qp17-hu",
     "build_sha": "8c612dd2",
     "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
