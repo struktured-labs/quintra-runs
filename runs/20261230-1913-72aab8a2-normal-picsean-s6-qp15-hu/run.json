@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "id": "20261230-1913-72aab8a2-normal-picsean-s6-qp15-hu",
+  "build_sha": "72aab8a2",
+  "rom_sha256": "ca3014ce0748d1ce37730ada04fe2f2e4da5a3791817505fd2c163b516664979",
+  "rom_size": 2097152,
+  "emulator": {
+    "name": "pyboy",
+    "version": "2.7.0",
+    "window": "null",
+    "cgb": true
+  },
+  "hero": "Picsean",
+  "class_id": 3,
+  "player_type": "human-style",
+  "player_policy": "official-wrap-v13+human-hands",
+  "run_kind": "stage-start",
+  "start_state": "quintra-stage-06-entry-picsean.pyboy",
+  "difficulty": "normal",
+  "seed": 1369886733,
+  "started": "2026-12-30T19:13:38-05:00",
+  "ended": "2026-12-30T19:13:40-05:00",
+  "timezone": "America/New_York",
+  "outcome": "died",
+  "timings": {
+    "wall_s": 1.71,
+    "play_s": 23,
+    "emulated_frames": 1336,
+    "video_frames": 167,
+    "fps": 781.3,
+    "realtime_x": 13.08
+  },
+  "profile": {
+    "wall_s": 1.71,
+    "emulated_frames": 1336,
+    "fps": 781.3,
+    "realtime_x": 13.08,
+    "seconds": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "calls": {
+      "policy": 0,
+      "pathing": 0,
+      "observe": 0,
+      "emu": 0,
+      "capture": 0,
+      "video": 0,
+      "save_state": 0
+    },
+    "pct_of_wall": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "path_cache": {
+      "hit": 2,
+      "miss": 32,
+      "hit_rate": 0.059
+    },
+    "accounted_s": 0.0
+  },
+  "deaths": [
+    {
+      "stage": 6,
+      "room": 126,
+      "in_boss": 0,
+      "cause": "blind",
+      "status": "blind",
+      "status_at_death": "blind",
+      "status_age_s": 0.0,
+      "enemy_kinds": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "hp_before": 2,
+      "play_s": 23,
+      "frame": 1336,
+      "score": 0,
+      "coins": 41,
+      "hostiles_alive": 10,
+      "projectiles": 0
+    }
+  ],
+  "stages": [
+    {
+      "stage": 6,
+      "play_s": 23,
+      "wall_s": 1.69,
+      "frames": 1336,
+      "rooms": [
+        126
+      ],
+      "room_count": 1,
+      "dmg": 14,
+      "hits": 7,
+      "deaths": 1,
+      "death_causes": [
+        "blind"
+      ],
+      "boss_seen": 0,
+      "boss_cleared": 0,
+      "boss_s": 0.0,
+      "status": {
+        "blind": 4
+      },
+      "hp_min": 0,
+      "outcome": "died",
+      "hit_src": {
+        "shot": 2,
+        "other": 2,
+        "contact:7": 10
+      }
+    }
+  ],
+  "furthest": {
+    "stage": 6,
+    "room": 126,
+    "bosses": 5
+  },
+  "end": {
+    "screen": 5,
+    "screen_name": "room",
+    "hp": 0,
+    "hp_max": 12,
+    "mp": 10,
+    "room": 126,
+    "stage": 6,
+    "score": 0,
+    "coins": 41,
+    "bosses": 5,
+    "x": 55,
+    "y": 96
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/04-run-start.png",
+      "colors": 27,
+      "note": "stage-start quintra-stage-06-entry-picsean.pyboy screen=room stage=6 room=126",
+      "blank": false
+    },
+    {
+      "file": "screenshots/05-combat.png",
+      "colors": 27,
+      "note": "room=126 hp=12/12 hostiles=14",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-death.png",
+      "colors": 23,
+      "note": "death: blind room=126",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-gameover.png",
+      "colors": 8,
+      "note": "game over",
+      "blank": false
+    },
+    {
+      "file": "screenshots/09-final.png",
+      "colors": 8,
+      "note": "outcome=died screen=room",
+      "blank": false
+    }
+  ],
+  "video": "gameplay.mp4",
+  "gif": "gameplay-open.gif",
+  "telemetry": "telemetry.json",
+  "commentary": "commentary.md",
+  "notes": [
+    "Stage-start run loaded from quintra-stage-06-entry-picsean.pyboy (not a full boot).",
+    "Died stage 6 room 126 to blind."
+  ],
+  "bugs": [],
+  "blank_shots": []
+}
