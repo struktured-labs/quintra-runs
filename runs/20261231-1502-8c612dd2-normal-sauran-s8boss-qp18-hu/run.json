@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "20261231-1502-8c612dd2-normal-sauran-s8boss-qp18-hu",
+  "build_sha": "8c612dd2",
+  "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
+  "rom_size": 2097152,
+  "emulator": {
+    "name": "pyboy",
+    "version": "2.7.0",
+    "window": "null",
+    "cgb": true
+  },
+  "hero": "Sauran",
+  "class_id": 1,
+  "player_type": "human-style",
+  "player_policy": "official-wrap-v13+human-hands",
+  "run_kind": "stage-start",
+  "start_state": "quintra-stage-08-boss-sauran.pyboy",
+  "difficulty": "normal",
+  "seed": 1369886733,
+  "started": "2026-12-31T15:02:25-05:00",
+  "ended": "2026-12-31T15:02:29-05:00",
+  "timezone": "America/New_York",
+  "outcome": "died",
+  "timings": {
+    "wall_s": 3.98,
+    "play_s": 64,
+    "emulated_frames": 3832,
+    "video_frames": 479,
+    "fps": 962.8,
+    "realtime_x": 16.12
+  },
+  "profile": {
+    "wall_s": 3.98,
+    "emulated_frames": 3832,
+    "fps": 962.8,
+    "realtime_x": 16.12,
+    "seconds": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "calls": {
+      "policy": 0,
+      "pathing": 0,
+      "observe": 0,
+      "emu": 0,
+      "capture": 0,
+      "video": 0,
+      "save_state": 0
+    },
+    "pct_of_wall": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "path_cache": {
+      "hit": 0,
+      "miss": 0,
+      "hit_rate": 0.0
+    },
+    "accounted_s": 0.0
+  },
+  "deaths": [
+    {
+      "stage": 8,
+      "room": 190,
+      "in_boss": 1,
+      "cause": "boss",
+      "status": "",
+      "status_at_death": "",
+      "status_age_s": null,
+      "enemy_kinds": [
+        1
+      ],
+      "hp_before": 1,
+      "play_s": 64,
+      "frame": 3832,
+      "score": 0,
+      "coins": 56,
+      "hostiles_alive": 1,
+      "projectiles": 3
+    }
+  ],
+  "stages": [
+    {
+      "stage": 8,
+      "play_s": 64,
+      "wall_s": 3.95,
+      "frames": 3832,
+      "rooms": [
+        190
+      ],
+      "room_count": 1,
+      "dmg": 16,
+      "hits": 10,
+      "deaths": 1,
+      "death_causes": [
+        "boss"
+      ],
+      "boss_seen": 1,
+      "boss_cleared": 0,
+      "boss_s": 63.87,
+      "status": {},
+      "hp_min": 0,
+      "outcome": "died",
+      "hit_src": {
+        "shot": 5,
+        "other": 11
+      }
+    }
+  ],
+  "furthest": {
+    "stage": 8,
+    "room": 190,
+    "bosses": 7
+  },
+  "end": {
+    "screen": 5,
+    "screen_name": "room",
+    "hp": 0,
+    "hp_max": 14,
+    "mp": 0,
+    "room": 190,
+    "stage": 8,
+    "score": 0,
+    "coins": 56,
+    "bosses": 7,
+    "x": 13,
+    "y": 64
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/04-run-start.png",
+      "colors": 25,
+      "note": "stage-start quintra-stage-08-boss-sauran.pyboy screen=room stage=8 room=190",
+      "blank": false
+    },
+    {
+      "file": "screenshots/11-boss-s8.png",
+      "colors": 25,
+      "note": "colossus stage 8",
+      "blank": false
+    },
+    {
+      "file": "screenshots/05-combat.png",
+      "colors": 25,
+      "note": "room=190 hp=14/14 hostiles=1",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-death.png",
+      "colors": 29,
+      "note": "death: boss room=190",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-gameover.png",
+      "colors": 8,
+      "note": "game over",
+      "blank": false
+    },
+    {
+      "file": "screenshots/09-final.png",
+      "colors": 8,
+      "note": "outcome=died screen=room",
+      "blank": false
+    }
+  ],
+  "video": "gameplay.mp4",
+  "gif": "gameplay-open.gif",
+  "telemetry": "telemetry.json",
+  "commentary": "commentary.md",
+  "notes": [
+    "Stage-start run loaded from quintra-stage-08-boss-sauran.pyboy (not a full boot).",
+    "Entered a Colossus fight on stage 8.",
+    "Died stage 8 room 190 to boss during boss."
+  ],
+  "bugs": [],
+  "blank_shots": []
+}
