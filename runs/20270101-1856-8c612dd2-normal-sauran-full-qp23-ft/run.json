@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "id": "20270101-1856-8c612dd2-normal-sauran-full-qp23-ft",
+  "build_sha": "8c612dd2",
+  "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
+  "rom_size": 2097152,
+  "emulator": {
+    "name": "pyboy",
+    "version": "2.7.0",
+    "window": "null",
+    "cgb": true
+  },
+  "hero": "Sauran",
+  "class_id": 1,
+  "player_type": "first-timer",
+  "player_policy": "official-wrap-v13+first-timer-hands",
+  "run_kind": "full",
+  "start_state": null,
+  "difficulty": "normal",
+  "seed": 2064126498,
+  "started": "2027-01-01T18:56:48-05:00",
+  "ended": "2027-01-01T18:56:54-05:00",
+  "timezone": "America/New_York",
+  "outcome": "died",
+  "timings": {
+    "wall_s": 5.81,
+    "play_s": 113,
+    "emulated_frames": 6794,
+    "video_frames": 669,
+    "fps": 1169.4,
+    "realtime_x": 19.58
+  },
+  "profile": {
+    "wall_s": 5.81,
+    "emulated_frames": 6794,
+    "fps": 1169.4,
+    "realtime_x": 19.58,
+    "seconds": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "calls": {
+      "policy": 0,
+      "pathing": 0,
+      "observe": 0,
+      "emu": 0,
+      "capture": 0,
+      "video": 0,
+      "save_state": 0
+    },
+    "pct_of_wall": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "path_cache": {
+      "hit": 171,
+      "miss": 288,
+      "hit_rate": 0.373
+    },
+    "accounted_s": 0.0
+  },
+  "deaths": [
+    {
+      "stage": 1,
+      "room": 15,
+      "in_boss": 0,
+      "cause": "enemy_contact_or_shot",
+      "status": "",
+      "status_at_death": "",
+      "status_age_s": null,
+      "enemy_kinds": [
+        34,
+        2,
+        2,
+        2
+      ],
+      "hp_before": 1,
+      "play_s": 113,
+      "frame": 6794,
+      "score": 0,
+      "coins": 15,
+      "hostiles_alive": 4,
+      "projectiles": 3
+    }
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "play_s": 113,
+      "wall_s": 5.27,
+      "frames": 6794,
+      "rooms": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "room_count": 4,
+      "dmg": 12,
+      "hits": 7,
+      "deaths": 1,
+      "death_causes": [
+        "enemy_contact_or_shot"
+      ],
+      "boss_seen": 0,
+      "boss_cleared": 0,
+      "boss_s": 0.0,
+      "status": {},
+      "hp_min": 0,
+      "outcome": "died",
+      "hit_src": {
+        "other": 2,
+        "shot": 8,
+        "contact:2": 2
+      }
+    }
+  ],
+  "furthest": {
+    "stage": 1,
+    "room": 15,
+    "bosses": 0
+  },
+  "end": {
+    "screen": 0,
+    "screen_name": "boot",
+    "hp": 0,
+    "hp_max": 10,
+    "mp": 2,
+    "room": 15,
+    "stage": 1,
+    "score": 0,
+    "coins": 15,
+    "bosses": 0,
+    "x": 38,
+    "y": 96
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/01-title.png",
+      "colors": 32,
+      "note": "title (intro muted)",
+      "blank": false
+    },
+    {
+      "file": "screenshots/02-class-select.png",
+      "colors": 27,
+      "note": "Sauran highlighted, difficulty=normal",
+      "blank": false
+    },
+    {
+      "file": "screenshots/04-run-start.png",
+      "colors": 33,
+      "note": "screen=room",
+      "blank": false
+    },
+    {
+      "file": "screenshots/05-combat.png",
+      "colors": 33,
+      "note": "room=12 hp=10/10 hostiles=17",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-puzzle-s1-r13.png",
+      "colors": 30,
+      "note": "solved puzzle in room 13",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-death.png",
+      "colors": 33,
+      "note": "death: enemy_contact_or_shot room=15",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-gameover.png",
+      "colors": 8,
+      "note": "game over",
+      "blank": false
+    },
+    {
+      "file": "screenshots/09-final.png",
+      "colors": 8,
+      "note": "outcome=died screen=boot",
+      "blank": false
+    }
+  ],
+  "video": "gameplay.mp4",
+  "gif": "gameplay-open.gif",
+  "telemetry": "telemetry.json",
+  "commentary": "commentary.md",
+  "notes": [
+    "Long intro detected; waited for the title screen before START.",
+    "Stage 1 room 13: rune_sequence (locked).",
+    "Solved rune_sequence in stage 1 room 13.",
+    "Stage 1 room 15: none combat-sealed.",
+    "Died stage 1 room 15 to enemy_contact_or_shot."
+  ],
+  "bugs": [],
+  "blank_shots": []
+}
