@@ -1,0 +1,323 @@
+{
+  "schema": "quintra-player-telemetry-v1",
+  "build": "8c612dd2",
+  "seed": 1369886733,
+  "hero": "Picsean",
+  "difficulty": "normal",
+  "started": "2027-01-01T18:57:55-05:00",
+  "outcome": "died",
+  "stages": [
+    {
+      "stage": 9,
+      "play_s": 40,
+      "wall_s": 3.0,
+      "frames": 2376,
+      "rooms": [
+        220
+      ],
+      "room_count": 1,
+      "dmg": 17,
+      "hits": 8,
+      "deaths": 1,
+      "death_causes": [
+        "boss"
+      ],
+      "boss_seen": 1,
+      "boss_cleared": 0,
+      "boss_s": 39.6,
+      "status": {},
+      "hp_min": 0,
+      "outcome": "died",
+      "hit_src": {
+        "shot": 3,
+        "other": 4,
+        "contact:1": 10
+      }
+    }
+  ],
+  "death": {
+    "stage": 9,
+    "room": 220,
+    "in_boss": 1,
+    "cause": "boss",
+    "status": "",
+    "status_at_death": "",
+    "status_age_s": null,
+    "enemy_kinds": [
+      1
+    ],
+    "hp_before": 2,
+    "play_s": 40,
+    "frame": 2376,
+    "score": 0,
+    "coins": 64,
+    "hostiles_alive": 1,
+    "projectiles": 3
+  },
+  "events": [
+    {
+      "type": "room",
+      "frame": 0,
+      "stage": 9,
+      "room": 220,
+      "world": false
+    },
+    {
+      "type": "boss",
+      "event": "seen",
+      "stage": 9,
+      "frame": 8
+    },
+    {
+      "type": "hit",
+      "frame": 224,
+      "stage": 9,
+      "room": 220,
+      "dmg": 1,
+      "hp": 13,
+      "x": 26,
+      "y": 30,
+      "act": 4,
+      "near": [
+        [
+          80,
+          1
+        ]
+      ],
+      "shots": [
+        23,
+        26
+      ],
+      "status": 0,
+      "sealed": false,
+      "world": false,
+      "tile": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "hit",
+      "frame": 728,
+      "stage": 9,
+      "room": 220,
+      "dmg": 2,
+      "hp": 11,
+      "x": 16,
+      "y": 74,
+      "act": 2,
+      "near": [
+        [
+          66,
+          1
+        ]
+      ],
+      "shots": [],
+      "status": 0,
+      "sealed": false,
+      "world": false,
+      "tile": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "hit",
+      "frame": 1112,
+      "stage": 9,
+      "room": 220,
+      "dmg": 4,
+      "hp": 7,
+      "x": 31,
+      "y": 26,
+      "act": 2,
+      "near": [
+        [
+          15,
+          1
+        ]
+      ],
+      "shots": [],
+      "status": 0,
+      "sealed": false,
+      "world": false,
+      "tile": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "hit",
+      "frame": 1280,
+      "stage": 9,
+      "room": 220,
+      "dmg": 1,
+      "hp": 6,
+      "x": 21,
+      "y": 34,
+      "act": 18,
+      "near": [
+        [
+          21,
+          1
+        ]
+      ],
+      "shots": [
+        9,
+        9
+      ],
+      "status": 0,
+      "sealed": false,
+      "world": false,
+      "tile": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "hit",
+      "frame": 1440,
+      "stage": 9,
+      "room": 220,
+      "dmg": 2,
+      "hp": 4,
+      "x": 23,
+      "y": 78,
+      "act": 4,
+      "near": [
+        [
+          127,
+          1
+        ]
+      ],
+      "shots": [],
+      "status": 0,
+      "sealed": false,
+      "world": false,
+      "tile": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "hit",
+      "frame": 1912,
+      "stage": 9,
+      "room": 220,
+      "dmg": 1,
+      "hp": 6,
+      "x": 41,
+      "y": 10,
+      "act": 4,
+      "near": [
+        [
+          23,
+          1
+        ]
+      ],
+      "shots": [
+        25,
+        31
+      ],
+      "status": 0,
+      "sealed": false,
+      "world": false,
+      "tile": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "hit",
+      "frame": 2176,
+      "stage": 9,
+      "room": 220,
+      "dmg": 4,
+      "hp": 2,
+      "x": 50,
+      "y": 36,
+      "act": 17,
+      "near": [
+        [
+          17,
+          1
+        ]
+      ],
+      "shots": [],
+      "status": 0,
+      "sealed": false,
+      "world": false,
+      "tile": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "hit",
+      "frame": 2376,
+      "stage": 9,
+      "room": 220,
+      "dmg": 2,
+      "hp": 0,
+      "x": 25,
+      "y": 45,
+      "act": 1,
+      "near": [
+        [
+          28,
+          1
+        ]
+      ],
+      "shots": [
+        28,
+        28
+      ],
+      "status": 0,
+      "sealed": false,
+      "world": false,
+      "tile": [
+        1,
+        1
+      ]
+    }
+  ],
+  "fun": {
+    "schema": "quintra-fun-v1",
+    "steps": 296,
+    "frames": 2368,
+    "action_counts": {
+      "idle": 8,
+      "move": 236,
+      "attack_move": 44,
+      "special": 8
+    },
+    "action_masks": {
+      "00": 8,
+      "01": 67,
+      "12": 21,
+      "02": 45,
+      "04": 78,
+      "08": 46,
+      "14": 7,
+      "18": 6,
+      "1c": 2,
+      "11": 8,
+      "21": 7,
+      "28": 1
+    },
+    "active_frames": 2368,
+    "idle_wait_frames": 0,
+    "backtrack_frames": 0,
+    "threat_frames": 2368,
+    "room_entries": 0,
+    "room_revisits": 0,
+    "close_calls": {
+      "low_hp_episodes": 1,
+      "recovered": 0,
+      "died_while_low": 1,
+      "clutch_boss_clears": 0
+    },
+    "heals": 1,
+    "low_hp_rule": "0 < hp <= max(2, 25% of hp_max)"
+  }
+}

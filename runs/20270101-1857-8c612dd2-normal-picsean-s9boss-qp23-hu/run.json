@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "id": "20270101-1857-8c612dd2-normal-picsean-s9boss-qp23-hu",
+  "build_sha": "8c612dd2",
+  "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
+  "rom_size": 2097152,
+  "emulator": {
+    "name": "pyboy",
+    "version": "2.7.0",
+    "window": "null",
+    "cgb": true
+  },
+  "hero": "Picsean",
+  "class_id": 3,
+  "player_type": "human-style",
+  "player_policy": "official-wrap-v13+human-hands",
+  "run_kind": "stage-start",
+  "start_state": "quintra-stage-09-boss-picsean.pyboy",
+  "difficulty": "normal",
+  "seed": 1369886733,
+  "started": "2027-01-01T18:57:55-05:00",
+  "ended": "2027-01-01T18:57:59-05:00",
+  "timezone": "America/New_York",
+  "outcome": "died",
+  "timings": {
+    "wall_s": 3.03,
+    "play_s": 40,
+    "emulated_frames": 2376,
+    "video_frames": 297,
+    "fps": 784.2,
+    "realtime_x": 13.13
+  },
+  "profile": {
+    "wall_s": 3.03,
+    "emulated_frames": 2376,
+    "fps": 784.2,
+    "realtime_x": 13.13,
+    "seconds": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "calls": {
+      "policy": 0,
+      "pathing": 0,
+      "observe": 0,
+      "emu": 0,
+      "capture": 0,
+      "video": 0,
+      "save_state": 0
+    },
+    "pct_of_wall": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "path_cache": {
+      "hit": 164,
+      "miss": 100,
+      "hit_rate": 0.621
+    },
+    "accounted_s": 0.0
+  },
+  "deaths": [
+    {
+      "stage": 9,
+      "room": 220,
+      "in_boss": 1,
+      "cause": "boss",
+      "status": "",
+      "status_at_death": "",
+      "status_age_s": null,
+      "enemy_kinds": [
+        1
+      ],
+      "hp_before": 2,
+      "play_s": 40,
+      "frame": 2376,
+      "score": 0,
+      "coins": 64,
+      "hostiles_alive": 1,
+      "projectiles": 3
+    }
+  ],
+  "stages": [
+    {
+      "stage": 9,
+      "play_s": 40,
+      "wall_s": 3.0,
+      "frames": 2376,
+      "rooms": [
+        220
+      ],
+      "room_count": 1,
+      "dmg": 17,
+      "hits": 8,
+      "deaths": 1,
+      "death_causes": [
+        "boss"
+      ],
+      "boss_seen": 1,
+      "boss_cleared": 0,
+      "boss_s": 39.6,
+      "status": {},
+      "hp_min": 0,
+      "outcome": "died",
+      "hit_src": {
+        "shot": 3,
+        "other": 4,
+        "contact:1": 10
+      }
+    }
+  ],
+  "furthest": {
+    "stage": 9,
+    "room": 220,
+    "bosses": 8
+  },
+  "end": {
+    "screen": 5,
+    "screen_name": "room",
+    "hp": 0,
+    "hp_max": 14,
+    "mp": 10,
+    "room": 220,
+    "stage": 9,
+    "score": 0,
+    "coins": 64,
+    "bosses": 8,
+    "x": 25,
+    "y": 44
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/04-run-start.png",
+      "colors": 26,
+      "note": "stage-start quintra-stage-09-boss-picsean.pyboy screen=room stage=9 room=220",
+      "blank": false
+    },
+    {
+      "file": "screenshots/11-boss-s9.png",
+      "colors": 25,
+      "note": "colossus stage 9",
+      "blank": false
+    },
+    {
+      "file": "screenshots/05-combat.png",
+      "colors": 25,
+      "note": "room=220 hp=14/14 hostiles=1",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-death.png",
+      "colors": 26,
+      "note": "death: boss room=220",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-gameover.png",
+      "colors": 8,
+      "note": "game over",
+      "blank": false
+    },
+    {
+      "file": "screenshots/09-final.png",
+      "colors": 8,
+      "note": "outcome=died screen=room",
+      "blank": false
+    }
+  ],
+  "video": "gameplay.mp4",
+  "gif": "gameplay-open.gif",
+  "telemetry": "telemetry.json",
+  "commentary": "commentary.md",
+  "notes": [
+    "Stage-start run loaded from quintra-stage-09-boss-picsean.pyboy (not a full boot).",
+    "Entered a Colossus fight on stage 9.",
+    "Died stage 9 room 220 to boss during boss."
+  ],
+  "bugs": [],
+  "blank_shots": []
+}
