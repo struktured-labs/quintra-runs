@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "id": "20270101-1457-8c612dd2-normal-vespine-full-qp22-hu",
+  "build_sha": "8c612dd2",
+  "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
+  "rom_size": 2097152,
+  "emulator": {
+    "name": "pyboy",
+    "version": "2.7.0",
+    "window": "null",
+    "cgb": true
+  },
+  "hero": "Vespine",
+  "class_id": 4,
+  "player_type": "human-style",
+  "player_policy": "official-wrap-v13+human-hands",
+  "run_kind": "full",
+  "start_state": null,
+  "difficulty": "normal",
+  "seed": 2064126524,
+  "started": "2027-01-01T14:57:12-05:00",
+  "ended": "2027-01-01T14:57:19-05:00",
+  "timezone": "America/New_York",
+  "outcome": "died",
+  "timings": {
+    "wall_s": 7.2,
+    "play_s": 149,
+    "emulated_frames": 8952,
+    "video_frames": 1114,
+    "fps": 1243.3,
+    "realtime_x": 20.82
+  },
+  "profile": {
+    "wall_s": 7.2,
+    "emulated_frames": 8952,
+    "fps": 1243.3,
+    "realtime_x": 20.82,
+    "seconds": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "calls": {
+      "policy": 0,
+      "pathing": 0,
+      "observe": 0,
+      "emu": 0,
+      "capture": 0,
+      "video": 0,
+      "save_state": 0
+    },
+    "pct_of_wall": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "path_cache": {
+      "hit": 1311,
+      "miss": 175,
+      "hit_rate": 0.882
+    },
+    "accounted_s": 0.0
+  },
+  "deaths": [
+    {
+      "stage": 1,
+      "room": 1,
+      "in_boss": 0,
+      "cause": "enemy_contact_or_shot",
+      "status": "bleed",
+      "status_at_death": "",
+      "status_age_s": 143.47,
+      "enemy_kinds": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "hp_before": 1,
+      "play_s": 149,
+      "frame": 8952,
+      "score": 0,
+      "coins": 2,
+      "hostiles_alive": 5,
+      "projectiles": 3
+    }
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "play_s": 149,
+      "wall_s": 6.43,
+      "frames": 8952,
+      "rooms": [
+        1,
+        2
+      ],
+      "room_count": 2,
+      "dmg": 13,
+      "hits": 13,
+      "deaths": 1,
+      "death_causes": [
+        "enemy_contact_or_shot"
+      ],
+      "boss_seen": 0,
+      "boss_cleared": 0,
+      "boss_s": 0.0,
+      "status": {
+        "bleed": 1
+      },
+      "hp_min": 0,
+      "outcome": "died",
+      "hit_src": {
+        "contact:33": 1,
+        "other": 8,
+        "shot": 4
+      }
+    }
+  ],
+  "furthest": {
+    "stage": 1,
+    "room": 2,
+    "bosses": 0
+  },
+  "end": {
+    "screen": 5,
+    "screen_name": "room",
+    "hp": 0,
+    "hp_max": 8,
+    "mp": 5,
+    "room": 1,
+    "stage": 1,
+    "score": 0,
+    "coins": 2,
+    "bosses": 0,
+    "x": 7,
+    "y": 40
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/01-title.png",
+      "colors": 26,
+      "note": "title (intro muted)",
+      "blank": false
+    },
+    {
+      "file": "screenshots/02-class-select.png",
+      "colors": 27,
+      "note": "Vespine highlighted, difficulty=normal",
+      "blank": false
+    },
+    {
+      "file": "screenshots/04-run-start.png",
+      "colors": 29,
+      "note": "screen=room",
+      "blank": false
+    },
+    {
+      "file": "screenshots/05-combat.png",
+      "colors": 29,
+      "note": "room=2 hp=8/8 hostiles=15",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-death.png",
+      "colors": 34,
+      "note": "death: enemy_contact_or_shot room=1",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-gameover.png",
+      "colors": 8,
+      "note": "game over",
+      "blank": false
+    },
+    {
+      "file": "screenshots/09-final.png",
+      "colors": 8,
+      "note": "outcome=died screen=room",
+      "blank": false
+    }
+  ],
+  "video": "gameplay.mp4",
+  "gif": "gameplay-open.gif",
+  "telemetry": "telemetry.json",
+  "commentary": "commentary.md",
+  "notes": [
+    "Long intro detected; waited for the title screen before START.",
+    "Stall 600f at stage 1 room 2 (150,70) hostiles=12 stale=True phase=None hp=6.",
+    "Stage 1 room 1: push_seal (locked).",
+    "Died stage 1 room 1 to enemy_contact_or_shot."
+  ],
+  "bugs": [],
+  "blank_shots": []
+}
