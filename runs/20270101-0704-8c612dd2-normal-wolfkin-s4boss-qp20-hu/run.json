@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "id": "20270101-0704-8c612dd2-normal-wolfkin-s4boss-qp20-hu",
+  "build_sha": "8c612dd2",
+  "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
+  "rom_size": 2097152,
+  "emulator": {
+    "name": "pyboy",
+    "version": "2.7.0",
+    "window": "null",
+    "cgb": true
+  },
+  "hero": "Wolfkin",
+  "class_id": 0,
+  "player_type": "human-style",
+  "player_policy": "official-wrap-v13+human-hands",
+  "run_kind": "stage-start",
+  "start_state": "quintra-stage-04-boss-wolfkin.pyboy",
+  "difficulty": "normal",
+  "seed": 1369886733,
+  "started": "2027-01-01T07:04:34-05:00",
+  "ended": "2027-01-01T07:04:35-05:00",
+  "timezone": "America/New_York",
+  "outcome": "died",
+  "timings": {
+    "wall_s": 0.68,
+    "play_s": 8,
+    "emulated_frames": 488,
+    "video_frames": 61,
+    "fps": 717.6,
+    "realtime_x": 12.02
+  },
+  "profile": {
+    "wall_s": 0.68,
+    "emulated_frames": 488,
+    "fps": 717.6,
+    "realtime_x": 12.02,
+    "seconds": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "calls": {
+      "policy": 0,
+      "pathing": 0,
+      "observe": 0,
+      "emu": 0,
+      "capture": 0,
+      "video": 0,
+      "save_state": 0
+    },
+    "pct_of_wall": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "path_cache": {
+      "hit": 0,
+      "miss": 0,
+      "hit_rate": 0.0
+    },
+    "accounted_s": 0.0
+  },
+  "deaths": [
+    {
+      "stage": 4,
+      "room": 86,
+      "in_boss": 1,
+      "cause": "boss",
+      "status": "",
+      "status_at_death": "",
+      "status_age_s": null,
+      "enemy_kinds": [
+        1
+      ],
+      "hp_before": 6,
+      "play_s": 8,
+      "frame": 488,
+      "score": 0,
+      "coins": 24,
+      "hostiles_alive": 1,
+      "projectiles": 0
+    }
+  ],
+  "stages": [
+    {
+      "stage": 4,
+      "play_s": 8,
+      "wall_s": 0.66,
+      "frames": 488,
+      "rooms": [
+        86
+      ],
+      "room_count": 1,
+      "dmg": 10,
+      "hits": 2,
+      "deaths": 1,
+      "death_causes": [
+        "boss"
+      ],
+      "boss_seen": 1,
+      "boss_cleared": 0,
+      "boss_s": 8.13,
+      "status": {},
+      "hp_min": 0,
+      "outcome": "died",
+      "hit_src": {
+        "other": 10
+      }
+    }
+  ],
+  "furthest": {
+    "stage": 4,
+    "room": 86,
+    "bosses": 3
+  },
+  "end": {
+    "screen": 5,
+    "screen_name": "room",
+    "hp": 0,
+    "hp_max": 10,
+    "mp": 4,
+    "room": 86,
+    "stage": 4,
+    "score": 0,
+    "coins": 24,
+    "bosses": 3,
+    "x": 147,
+    "y": 65
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/04-run-start.png",
+      "colors": 18,
+      "note": "stage-start quintra-stage-04-boss-wolfkin.pyboy screen=room stage=4 room=86",
+      "blank": false
+    },
+    {
+      "file": "screenshots/11-boss-s4.png",
+      "colors": 18,
+      "note": "colossus stage 4",
+      "blank": false
+    },
+    {
+      "file": "screenshots/05-combat.png",
+      "colors": 18,
+      "note": "room=86 hp=10/10 hostiles=1",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-death.png",
+      "colors": 20,
+      "note": "death: boss room=86",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-gameover.png",
+      "colors": 9,
+      "note": "game over",
+      "blank": false
+    },
+    {
+      "file": "screenshots/09-final.png",
+      "colors": 9,
+      "note": "outcome=died screen=room",
+      "blank": false
+    }
+  ],
+  "video": "gameplay.mp4",
+  "gif": "gameplay-open.gif",
+  "telemetry": "telemetry.json",
+  "commentary": "commentary.md",
+  "notes": [
+    "Stage-start run loaded from quintra-stage-04-boss-wolfkin.pyboy (not a full boot).",
+    "Entered a Colossus fight on stage 4.",
+    "Died stage 4 room 86 to boss during boss."
+  ],
+  "bugs": [],
+  "blank_shots": []
+}
