@@ -1,6 +1,204 @@
 [
   {
     "schema": 1,
+    "id": "20270101-1458-8c612dd2-normal-wolfkin-full-qp22-ft",
+    "build_sha": "8c612dd2",
+    "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
+    "rom_size": 2097152,
+    "emulator": {
+      "name": "pyboy",
+      "version": "2.7.0",
+      "window": "null",
+      "cgb": true
+    },
+    "hero": "Wolfkin",
+    "class_id": 0,
+    "player_type": "first-timer",
+    "player_policy": "official-wrap-v13+first-timer-hands",
+    "run_kind": "full",
+    "start_state": null,
+    "difficulty": "normal",
+    "seed": 2064126511,
+    "started": "2027-01-01T14:58:13-05:00",
+    "ended": "2027-01-01T14:58:16-05:00",
+    "timezone": "America/New_York",
+    "outcome": "died",
+    "timings": {
+      "wall_s": 3.06,
+      "play_s": 37,
+      "emulated_frames": 2240,
+      "video_frames": 224,
+      "fps": 732.0,
+      "realtime_x": 12.26
+    },
+    "profile": {
+      "wall_s": 3.06,
+      "emulated_frames": 2240,
+      "fps": 732.0,
+      "realtime_x": 12.26,
+      "seconds": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "calls": {
+        "policy": 0,
+        "pathing": 0,
+        "observe": 0,
+        "emu": 0,
+        "capture": 0,
+        "video": 0,
+        "save_state": 0
+      },
+      "pct_of_wall": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "path_cache": {
+        "hit": 61,
+        "miss": 150,
+        "hit_rate": 0.289
+      },
+      "accounted_s": 0.0
+    },
+    "deaths": [
+      {
+        "stage": 1,
+        "room": 0,
+        "in_boss": 0,
+        "cause": "enemy_contact_or_shot",
+        "status": "",
+        "status_at_death": "",
+        "status_age_s": null,
+        "enemy_kinds": [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "hp_before": 1,
+        "play_s": 37,
+        "frame": 2240,
+        "score": 0,
+        "coins": 28,
+        "hostiles_alive": 7,
+        "projectiles": 4
+      }
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "play_s": 37,
+        "wall_s": 2.52,
+        "frames": 2240,
+        "rooms": [
+          0
+        ],
+        "room_count": 1,
+        "dmg": 10,
+        "hits": 10,
+        "deaths": 1,
+        "death_causes": [
+          "enemy_contact_or_shot"
+        ],
+        "boss_seen": 0,
+        "boss_cleared": 0,
+        "boss_s": 0.0,
+        "status": {},
+        "hp_min": 0,
+        "outcome": "died",
+        "hit_src": {
+          "shot": 4,
+          "contact:12": 2,
+          "other": 4
+        }
+      }
+    ],
+    "furthest": "stage 1, room 0",
+    "end": {
+      "screen": 5,
+      "screen_name": "room",
+      "hp": 0,
+      "hp_max": 8,
+      "mp": 4,
+      "room": 0,
+      "stage": 1,
+      "score": 0,
+      "coins": 28,
+      "bosses": 0,
+      "x": 178,
+      "y": 24
+    },
+    "video": "gameplay.mp4",
+    "gif": "gameplay-open.gif",
+    "telemetry": "telemetry.json",
+    "commentary": "commentary.md",
+    "notes": [
+      "Long intro detected; waited for the title screen before START.",
+      "Died stage 1 room 0 to enemy_contact_or_shot."
+    ],
+    "bugs": [],
+    "blank_shots": [],
+    "screenshots": [
+      {
+        "file": "screenshots/01-title.png",
+        "colors": 32,
+        "note": "title (intro muted)",
+        "blank": false
+      },
+      {
+        "file": "screenshots/02-class-select.png",
+        "colors": 27,
+        "note": "Wolfkin highlighted, difficulty=normal",
+        "blank": false
+      },
+      {
+        "file": "screenshots/04-run-start.png",
+        "colors": 31,
+        "note": "screen=room",
+        "blank": false
+      },
+      {
+        "file": "screenshots/05-combat.png",
+        "colors": 31,
+        "note": "room=0 hp=8/8 hostiles=14",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-death.png",
+        "colors": 27,
+        "note": "death: enemy_contact_or_shot room=0",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-gameover.png",
+        "colors": 8,
+        "note": "game over",
+        "blank": false
+      },
+      {
+        "file": "screenshots/09-final.png",
+        "colors": 8,
+        "note": "outcome=died screen=room",
+        "blank": false
+      }
+    ],
+    "href": "runs/20270101-1458-8c612dd2-normal-wolfkin-full-qp22-ft/"
+  },
+  {
+    "schema": 1,
     "id": "20270101-1457-8c612dd2-normal-vespine-full-qp22-hu",
     "build_sha": "8c612dd2",
     "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
