@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "20261231-1900-8c612dd2-normal-corvin-s5boss-qp19-hu",
+  "build_sha": "8c612dd2",
+  "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
+  "rom_size": 2097152,
+  "emulator": {
+    "name": "pyboy",
+    "version": "2.7.0",
+    "window": "null",
+    "cgb": true
+  },
+  "hero": "Corvin",
+  "class_id": 2,
+  "player_type": "human-style",
+  "player_policy": "official-wrap-v13+human-hands",
+  "run_kind": "stage-start",
+  "start_state": "quintra-stage-05-boss-corvin.pyboy",
+  "difficulty": "normal",
+  "seed": 1369886733,
+  "started": "2026-12-31T19:00:02-05:00",
+  "ended": "2026-12-31T19:00:10-05:00",
+  "timezone": "America/New_York",
+  "outcome": "died",
+  "timings": {
+    "wall_s": 8.4,
+    "play_s": 215,
+    "emulated_frames": 12904,
+    "video_frames": 1613,
+    "fps": 1536.2,
+    "realtime_x": 25.72
+  },
+  "profile": {
+    "wall_s": 8.4,
+    "emulated_frames": 12904,
+    "fps": 1536.2,
+    "realtime_x": 25.72,
+    "seconds": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "calls": {
+      "policy": 0,
+      "pathing": 0,
+      "observe": 0,
+      "emu": 0,
+      "capture": 0,
+      "video": 0,
+      "save_state": 0
+    },
+    "pct_of_wall": {
+      "policy": 0.0,
+      "pathing": 0.0,
+      "observe": 0.0,
+      "emu": 0.0,
+      "capture": 0.0,
+      "video": 0.0,
+      "save_state": 0.0
+    },
+    "path_cache": {
+      "hit": 0,
+      "miss": 0,
+      "hit_rate": 0.0
+    },
+    "accounted_s": 0.0
+  },
+  "deaths": [
+    {
+      "stage": 5,
+      "room": 110,
+      "in_boss": 1,
+      "cause": "boss",
+      "status": "",
+      "status_at_death": "",
+      "status_age_s": null,
+      "enemy_kinds": [
+        1
+      ],
+      "hp_before": 1,
+      "play_s": 215,
+      "frame": 12904,
+      "score": 0,
+      "coins": 32,
+      "hostiles_alive": 1,
+      "projectiles": 0
+    }
+  ],
+  "stages": [
+    {
+      "stage": 5,
+      "play_s": 215,
+      "wall_s": 8.38,
+      "frames": 12904,
+      "rooms": [
+        110
+      ],
+      "room_count": 1,
+      "dmg": 9,
+      "hits": 9,
+      "deaths": 1,
+      "death_causes": [
+        "boss"
+      ],
+      "boss_seen": 1,
+      "boss_cleared": 0,
+      "boss_s": 215.07,
+      "status": {
+        "haste": 11
+      },
+      "hp_min": 0,
+      "outcome": "died",
+      "hit_src": {
+        "shot": 3,
+        "other": 6
+      }
+    }
+  ],
+  "furthest": {
+    "stage": 5,
+    "room": 110,
+    "bosses": 4
+  },
+  "end": {
+    "screen": 5,
+    "screen_name": "room",
+    "hp": 0,
+    "hp_max": 8,
+    "mp": 8,
+    "room": 110,
+    "stage": 5,
+    "score": 0,
+    "coins": 32,
+    "bosses": 4,
+    "x": 182,
+    "y": 103
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/04-run-start.png",
+      "colors": 22,
+      "note": "stage-start quintra-stage-05-boss-corvin.pyboy screen=room stage=5 room=110",
+      "blank": false
+    },
+    {
+      "file": "screenshots/11-boss-s5.png",
+      "colors": 22,
+      "note": "colossus stage 5",
+      "blank": false
+    },
+    {
+      "file": "screenshots/05-combat.png",
+      "colors": 22,
+      "note": "room=110 hp=8/8 hostiles=1",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-death.png",
+      "colors": 19,
+      "note": "death: boss room=110",
+      "blank": false
+    },
+    {
+      "file": "screenshots/08-gameover.png",
+      "colors": 22,
+      "note": "game over",
+      "blank": false
+    },
+    {
+      "file": "screenshots/09-final.png",
+      "colors": 22,
+      "note": "outcome=died screen=room",
+      "blank": false
+    }
+  ],
+  "video": "gameplay.mp4",
+  "gif": "gameplay-open.gif",
+  "telemetry": "telemetry.json",
+  "commentary": "commentary.md",
+  "notes": [
+    "Stage-start run loaded from quintra-stage-05-boss-corvin.pyboy (not a full boot).",
+    "Entered a Colossus fight on stage 5.",
+    "Died stage 5 room 110 to boss during boss."
+  ],
+  "bugs": [],
+  "blank_shots": []
+}
