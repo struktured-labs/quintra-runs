@@ -1,6 +1,204 @@
 [
   {
     "schema": 1,
+    "id": "20261231-1858-8c612dd2-normal-corvin-full-qp19-ft",
+    "build_sha": "8c612dd2",
+    "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
+    "rom_size": 2097152,
+    "emulator": {
+      "name": "pyboy",
+      "version": "2.7.0",
+      "window": "null",
+      "cgb": true
+    },
+    "hero": "Corvin",
+    "class_id": 2,
+    "player_type": "first-timer",
+    "player_policy": "official-wrap-v13+first-timer-hands",
+    "run_kind": "full",
+    "start_state": null,
+    "difficulty": "normal",
+    "seed": 2064126523,
+    "started": "2026-12-31T18:58:57-05:00",
+    "ended": "2026-12-31T18:59:01-05:00",
+    "timezone": "America/New_York",
+    "outcome": "died",
+    "timings": {
+      "wall_s": 3.56,
+      "play_s": 52,
+      "emulated_frames": 3132,
+      "video_frames": 310,
+      "fps": 879.8,
+      "realtime_x": 14.73
+    },
+    "profile": {
+      "wall_s": 3.56,
+      "emulated_frames": 3132,
+      "fps": 879.8,
+      "realtime_x": 14.73,
+      "seconds": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "calls": {
+        "policy": 0,
+        "pathing": 0,
+        "observe": 0,
+        "emu": 0,
+        "capture": 0,
+        "video": 0,
+        "save_state": 0
+      },
+      "pct_of_wall": {
+        "policy": 0.0,
+        "pathing": 0.0,
+        "observe": 0.0,
+        "emu": 0.0,
+        "capture": 0.0,
+        "video": 0.0,
+        "save_state": 0.0
+      },
+      "path_cache": {
+        "hit": 59,
+        "miss": 109,
+        "hit_rate": 0.351
+      },
+      "accounted_s": 0.0
+    },
+    "deaths": [
+      {
+        "stage": 1,
+        "room": 1,
+        "in_boss": 0,
+        "cause": "enemy_contact_or_shot",
+        "status": "",
+        "status_at_death": "",
+        "status_age_s": null,
+        "enemy_kinds": [
+          30,
+          13,
+          13,
+          13,
+          13
+        ],
+        "hp_before": 1,
+        "play_s": 52,
+        "frame": 3132,
+        "score": 0,
+        "coins": 6,
+        "hostiles_alive": 5,
+        "projectiles": 0
+      }
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "play_s": 52,
+        "wall_s": 3.05,
+        "frames": 3132,
+        "rooms": [
+          0,
+          1
+        ],
+        "room_count": 2,
+        "dmg": 7,
+        "hits": 7,
+        "deaths": 1,
+        "death_causes": [
+          "enemy_contact_or_shot"
+        ],
+        "boss_seen": 0,
+        "boss_cleared": 0,
+        "boss_s": 0.0,
+        "status": {},
+        "hp_min": 0,
+        "outcome": "died",
+        "hit_src": {
+          "shot": 1,
+          "contact:13": 5,
+          "contact:30": 1
+        }
+      }
+    ],
+    "furthest": "stage 1, room 1",
+    "end": {
+      "screen": 5,
+      "screen_name": "room",
+      "hp": 0,
+      "hp_max": 6,
+      "mp": 8,
+      "room": 1,
+      "stage": 1,
+      "score": 0,
+      "coins": 6,
+      "bosses": 0,
+      "x": 96,
+      "y": 0
+    },
+    "video": "gameplay.mp4",
+    "gif": "gameplay-open.gif",
+    "telemetry": "telemetry.json",
+    "commentary": "commentary.md",
+    "notes": [
+      "Long intro detected; waited for the title screen before START.",
+      "Stage 1 room 1: push_seal (locked).",
+      "Died stage 1 room 1 to enemy_contact_or_shot."
+    ],
+    "bugs": [],
+    "blank_shots": [],
+    "screenshots": [
+      {
+        "file": "screenshots/01-title.png",
+        "colors": 32,
+        "note": "title (intro muted)",
+        "blank": false
+      },
+      {
+        "file": "screenshots/02-class-select.png",
+        "colors": 27,
+        "note": "Corvin highlighted, difficulty=normal",
+        "blank": false
+      },
+      {
+        "file": "screenshots/04-run-start.png",
+        "colors": 28,
+        "note": "screen=room",
+        "blank": false
+      },
+      {
+        "file": "screenshots/05-combat.png",
+        "colors": 28,
+        "note": "room=0 hp=6/6 hostiles=14",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-death.png",
+        "colors": 32,
+        "note": "death: enemy_contact_or_shot room=1",
+        "blank": false
+      },
+      {
+        "file": "screenshots/08-gameover.png",
+        "colors": 28,
+        "note": "game over",
+        "blank": false
+      },
+      {
+        "file": "screenshots/09-final.png",
+        "colors": 28,
+        "note": "outcome=died screen=room",
+        "blank": false
+      }
+    ],
+    "href": "runs/20261231-1858-8c612dd2-normal-corvin-full-qp19-ft/"
+  },
+  {
+    "schema": 1,
     "id": "20261231-1857-8c612dd2-normal-picsean-full-qp19-hu",
     "build_sha": "8c612dd2",
     "rom_sha256": "305e3eec45f44a007a5531f5f9337f4ae4e4bd96a32546bfc6b4c6a34d03821a",
